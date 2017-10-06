@@ -1,1 +1,1 @@
-Probably the best way to learn about the case feeder is by watching [this video](http://youtube.com/somevideo).
+Probably the best way to learn about the case feeder is by watching [this video](https://www.youtube.com/watch?v=ZpMwxtec5aw&feature=youtu.be).
